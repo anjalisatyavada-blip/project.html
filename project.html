@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" align-text="center">
+
+    <!-- Project Title -->
+    <title>Smart User Portal & Admin Dashboard</title>
+</head>
+<body>
+
+    <h1>training Trains jewellery E-commerce&DigiGold platform</h1> 
+    <h4>A complete jewellery shopping and gold savings web application similar to Thangamayil.</h><br>
+    
+
+    <h1><u>project objective</u></h1>
+    <h3> To develop a modern jewellery e-commerce platform that enables customers to:</h3>
+
+    <ul>
+        <li>Browse jewellery collecions</li>
+        <li>purchase jewellery online</li>
+        <li>join DigiGold saving schemes</li>
+        <li>Track savings</li>
+        <li>make online payments</li>
+        <li>Redeem savings in stores</li>
+        <li>Manage orders</li>
+        <li> Receive notifications</li>
+    </ul>
+
+    <h1><b>User Roles<b></h1>
+    <h2><b>customer<b></h2>
+        
+        <!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Form</h2>
+
+        <input type="text" id="name" placeholder="Full Name"><br>
+        <input type="email" id="email" placeholder="Email"><br>
+        <input type="password" id="password" placeholder="Password"><br>
+
+        <button onclick="register()">Register</button><br>
+
+        <p>Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+
+
+    
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Browse Products</h1>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product">
+            <h3>Smartphone</h3>
+            <p>₹15,999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product">
+            <h3>Laptop</h3>
+            <p>₹45,999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product">
+            <h3>Headphones</h3>
+            <p>₹1,999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product">
+            <h3>Smart Watch</h3>
+            <p>₹3,499</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wishlist-container">
+        <h1>My Wishlist</h1>
+
+        <div class="wishlist-item">
+            <img src="https://via.placeholder.com/120" alt="Product">
+            <div class="product-info">
+                <h3>Smartphone</h3>
+                <p>Price: ₹15,999</p>
+            </div>
+            <button class="remove-btn">Remove</button>
+        </div>
+
+        <div class="wishlist-item">
+            <img src="https://via.placeholder.com/120" alt="Product">
+            <div class="product-info">
+                <h3>Laptop</h3>
+                <p>Price: ₹45,999</p>
+            </div>
+            <button class="remove-btn">Remove</button>
+        </div>
+
+    </div>
+
+
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cart-container">
+    <h1>Shopping Cart</h1>
+
+    <div class="cart-item">
+        <span>Smartphone</span>
+        <span>₹15,999</span>
+    </div>
+
+    <div class="cart-item">
+        <span>Headphones</span>
+        <span>₹1,999</span>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: ₹17,998</h3>
+    </div>
+
+    <button class="checkout-btn">Proceed to Checkout</button>
+</div>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="checkout-container">
+    <h2>Checkout</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required><br>
+        <input type="email" placeholder="Email Address" required><br>
+        <input type="text" placeholder="Phone Number" required><br>
+        <textarea placeholder="Shipping Address" required></textarea>
+
+        <h3>Payment Method</h3>
+
+        <label>
+            <input type="radio" name="payment" checked><br>
+            Cash on Delivery
+        </label>
+
+        <label>
+            <input type="radio" name="payment"><br>
+            Credit/Debit Card <br>
+        </label>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+<div class="digigold-card">
+    <h2>DigiGold Savings</h2><br>
+    <p>Total Gold Holdings: 2.5 grams</p>
+    <p>Current Value: ₹25,000</p>
+    <button>Buy Gold</button>
+    <button>Sell Gold</button>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="tracking-container">
+    <h2>Order Tracking</h2>
+
+    <div class="order-info">
+        <p><strong>Order ID:</strong> #ORD12345</p>
+        <p><strong>Product:</strong> Smartphone</p>
+    </div>
+
+    <div class="tracking-steps">
+        <div class="step active">✓ Order Placed</div>
+        <div class="step active">✓ Packed</div>
+        <div class="step active">✓ Shipped</div>
+        <div class="step">🚚 Out for Delivery</div>
+        <div class="step">📦 Delivered</div>
+    </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="history-container">
+    <h2>Payment History</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Transaction ID</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>TXN1001</td>
+                <td>22-06-2026</td>
+                <td>₹1,999</td>
+                <td class="success">Successful</td>
+            </tr>
+            <tr>
+                <td>TXN1002</td>
+                <td>20-06-2026</td>
+                <td>₹5,499</td>
+                <td class="success">Successful</td>
+            </tr>
+            <tr>
+                <td>TXN1003</td>
+                <td>18-06-2026</td>
+                <td>₹999</td>
+                <td class="pending">Pending</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="profile-container">
+    <h2>My Profile</h2>
+
+    <div class="profile-image">
+        <img src="https://via.placeholder.com/120" alt="Profile Picture">
+    </div>
+
+    <form>
+        <input type="text" placeholder="Full Name" value="John Doe"><br>
+        <input type="email" placeholder="Email Address" value="john@example.com"><br>
+        <input type="tel" placeholder="Phone Number" value="+91 9876543210"><br>
+        <textarea placeholder="Address">Hyderabad, India</textarea><br>
+
+        <button type="submit">Update Profile</button>
+    </form>
+</div><br>
+
+<h1><b>Admin<b></h1>
+    
+<ul>
+        <li>Dashboard</li>
+        <li>product management</li>
+        <li>inventory management</li>
+        <li>DigiGold management</li>
+        <li>Customer management</li>
+        <li>Reports</li>
+        <li>Manage orders</li>
+        <li> marketing Campaigns</li>
+    </ul>
+
+    <h1><b>Branch manager</b></h1>
+    <ul>
+        <li>Redeem DigiGold</li>
+        <li>View Orders</li>
+        <li>customer Verification</li>
+        <li>Branch reports</li>
+        </ul>
+
+        <h1><b>4.Functional Requirements</b></h1>
+        <h3>Authentication Module</h3>
+        <h5>customer</h5>
+        
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile OTP Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Mobile OTP Login</h2>
+
+  <input type="tel" id="mobile" placeholder="Enter Mobile Number" maxlength="10"><br>
+
+  <button onclick="sendOTP()">Send OTP</button><br>
+
+  <div id="otpSection" style="display:none;">
+    <input type="text" id="otp" placeholder="Enter OTP" maxlength="6"><br>
+    <button onclick="verifyOTP()">Verify OTP</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Email Login</h2>
+
+    <form onsubmit="login(event)">
+        <input type="email" id="email" placeholder="Enter Email" required><br>
+        <input type="password" id="password" placeholder="Enter Password" required><br>
+
+        <button type="submit">Login</button>
+
+        <p>
+            <a href="forgot-password.html">Forgot Password?</a>
+        </p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="verification-container">
+    <h2>Profile Verification</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required><br>
+        
+        <input type="text" placeholder="Aadhaar Number" required><br>
+        
+        
+        <input type="text" placeholder="PAN Number" required><br>
+        
+
+        <label>Upload ID Proof</label>
+        <input type="file" required><br>
+
+        <button type="submit">Submit Verification</button>
+    </form>
+</div><br>
+
+<h1><b>Admin</b></h1>
+
+<ul>
+    <li>Admin login</li><br>
+    <li>Role-based Access</li>
+</ul>
+
+
+</body>
+</html>
+
